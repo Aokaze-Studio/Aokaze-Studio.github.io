@@ -13,7 +13,7 @@ const MAX_APPS = Number(process.env.MAX_APPS || 200);
 const MAX_VERSIONS = Number(process.env.MAX_VERSIONS || 20);
 const CONCURRENCY = 3;
 const OVERRIDE_DIR = "apps";
-const STORE_URL = "https://aokazestudio.zhyllanfyllah.my.id";
+const STORE_URL = "https://aokaze-studio.github.io";
 const LOGO = "https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/aokaze-studio/aokaze-1-8-bgr.svg";
 const FAVICON = "https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/aokaze-studio/favicon.svg";
 const MATERIAL_CSS = "https://cdn.zhyllanfyllah.my.id/cdn/public/css/materialZ/1.0.0.css?v=1.2.0";
@@ -616,8 +616,9 @@ async function writePages(apps) {
     log(`menulis ${total} halaman di ${PAGE_DIR}/pkg/`);
 }
 
-async function writeSitemaps(apps) {
+async function writeSitemaps(apps, generatedAt) {
     const namespace = "http://www.sitemaps.org/schemas/sitemap/0.9";
+    const lastmod = new Date(generatedAt).toISOString();
     const sitemapFiles = new Set();
     const sitemapUrls = [];
 
@@ -637,7 +638,7 @@ async function writeSitemaps(apps) {
 
         const filename = `app-${appId}.xml`;
         const entries = pages
-            .map((page) => `    <url>\n        <loc>${esc(`${STORE_URL}/${String(page).replace(/^\/+/, "")}`)}</loc>\n    </url>`)
+            .map((page) => `    <url>\n        <loc>${esc(`${STORE_URL}/${String(page).replace(/^\/+/, "")}`)}</loc>\n        <lastmod>${lastmod}</lastmod>\n    </url>`)
             .join("\n");
         const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="${namespace}">\n${entries}\n</urlset>\n`;
 
@@ -653,7 +654,7 @@ async function writeSitemaps(apps) {
     }
 
     const sitemapEntries = sitemapUrls
-        .map((url) => `    <sitemap>\n        <loc>${esc(url)}</loc>\n    </sitemap>`)
+        .map((url) => `    <sitemap>\n        <loc>${esc(url)}</loc>\n        <lastmod>${lastmod}</lastmod>\n    </sitemap>`)
         .join("\n");
     const indexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="${namespace}">\n${sitemapEntries}\n</sitemapindex>\n`;
 
@@ -720,7 +721,7 @@ async function main() {
 
     await mkdir(path.dirname(OUT_FILE), { recursive: true });
     await writeFile(OUT_FILE, JSON.stringify(payload, null, 2) + "\n", "utf8");
-    await writeSitemaps(visible);
+    await writeSitemaps(visible, payload.generated_at);
 
     log(`menulis ${OUT_FILE}: ${visible.length} aplikasi`);
     for (const app of visible) {

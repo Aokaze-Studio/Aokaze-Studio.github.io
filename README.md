@@ -44,14 +44,14 @@ Workflow deploy menggunakan `GITHUB_TOKEN` bawaan dengan izin Pages yang
 didefinisikan di file workflow. Buka **Settings → Pages → Build and deployment**
 dan pilih **GitHub Actions** sebagai sumber deploy.
 
-### Domain dan visibilitas
+### URL dan visibilitas
 
-File `CNAME` memakai domain `aokazestudio.zhyllanfyllah.my.id`. Tambahkan
-domain yang sama pada **Settings → Pages → Custom domain**, lalu arahkan DNS
-record subdomain sebagai CNAME ke `OWNER.github.io` sesuai pemilik repository
-GitHub, dengan proxy DNS dimatikan. Cloudflare masih boleh dipakai untuk
-mengelola DNS, tetapi situsnya dilayani oleh GitHub Pages, bukan Cloudflare
-Pages.
+URL utama situs adalah `https://aokaze-studio.github.io/`. Agar URL tersebut
+menjadi root tanpa nama repository, repository GitHub harus bernama
+`aokaze-studio.github.io` dan berada pada akun atau organisasi `aokaze-studio`.
+Jika nama repository berbeda, GitHub Pages akan memakai URL dengan tambahan
+`/<nama-repository>/`; sesuaikan `STORE_URL` di generator dan sitemap dengan URL
+tersebut.
 
 GitHub Pages untuk repository privat memerlukan paket GitHub yang mendukungnya.
 Jika paket akun tidak mendukung Pages privat, jadikan repository publik atau

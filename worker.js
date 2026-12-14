@@ -51,7 +51,7 @@ const APPTEKA_FETCH_HEADERS = {
 // diizinkan.
 const ALLOWED_ORIGINS = new Set([
   'https://zhyllanfyllah.my.id',
-  'https://aokazestudio.zhyllanfyllah.my.id',
+  'https://aokaze-studio.github.io',
 ]);
 
 // Kunci CORS per request: echo Origin yang diizinkan, atau '*' bila tidak
