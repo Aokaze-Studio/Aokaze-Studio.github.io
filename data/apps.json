@@ -1,0 +1,219 @@
+{
+  "generated_at": "2026-12-14T15:19:14.730Z",
+  "source": "appteka",
+  "worker": "https://api-aokaze.zhyllanfyllah.my.id",
+  "user_id": 546680,
+  "apps": [
+    {
+      "package": "net.aokaze.osulink",
+      "app_id": "1cdr346779",
+      "label": "OsuLink",
+      "version": "0.0.1",
+      "version_code": 3,
+      "size": 12703331,
+      "downloads": 19,
+      "rating": 0,
+      "rate_count": 0,
+      "category": "Productivity",
+      "android": "8.0",
+      "min_sdk": 26,
+      "abi": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "sha1": "1cdea85f6299d97ceb204051e8733c0f8810d841",
+      "updated": 1796527063,
+      "icon": "https://appteka.store/icon/7d99cf36065e139155cb92b84a79aebb361e3329.png?e=1798070400&s=3btmiH7Yrhpb163UdfLTmg",
+      "description": "OsuLink adalah :\nSebuah aplikasi opensource pihak ketiga yang berfungsi untuk melacak skor, mendownload map, dan menghubungkan sistem download dengan bridge di OsuLink Desktop.\n\nPerlu diketahui, kami tidak berafiliasi dengan merek dagang Osu! (ppy), dan semua asset adalah milik pemiliknya masing-masing, kami hanya sebagai penyedia, bukan pemilik semua asset dan layanan yang kami gunakan🙏\n\nBridge dapat anda unduh di :\nhttps://github.com/Aokaze-Studio/OsuLink-Bridge\n\nCatatan :\nKami masih dalam tahap pengembangan awal, anda dapat berkontribusi untuk proyek ini dan bergabung dalam komunitas kami🙏\n\nJangan lupa,gabung komunitas berikut :\nDevelopment community :\nhttps://t.me/osulink\n\nDiscord community :\nhttps://discord.gg/4NGQxGwuu6",
+      "whats_new": "Build ke 3 versi 0.0.1\n- perbaikan UI kontributor\n- mengubah section\n- merapikan dan menambah keamanan sistem komunikasi dengan Desktop Bridge",
+      "screenshots": [
+        "https://appteka.store/screenshot/8b6ba7c35110c8cc135d3dda4f3783636865e47a.jpg?e=1798070400&s=z5UWBrpkX7gyPbNLAbtBjw",
+        "https://appteka.store/screenshot/8244829da4234a8b8461031fcea4f0297a6858e8.jpg?e=1798070400&s=u5WDyd80EG3vpvLhrpQqXg",
+        "https://appteka.store/screenshot/fb7dce60389a612d3eb0375e6b74d7150c07dea2.jpg?e=1798070400&s=DJ5Ph58NzUQq0b6zRKo_hw",
+        "https://appteka.store/screenshot/d2a2021060838cb668e0f9ae4df88bbe416968a0.jpg?e=1798070400&s=aNd5OvWQD5f_lywys1XNOg",
+        "https://appteka.store/screenshot/41f78f4b38fa0c56a1a4fb442fc98fe47b40c8b3.jpg?e=1798070400&s=yzIpIJkiojm_Xl8nJxdozA",
+        "https://appteka.store/screenshot/3851de31f23cbc663e520f2688be7d0be187dc9a.jpg?e=1798070400&s=bT4g4zmn-ShEdpwqXrkMaA",
+        "https://appteka.store/screenshot/c14655f508541c8aa8104dc6a10bf06fdb16c497.jpg?e=1798070400&s=SxvTHSvownj-S6cZd651Ng"
+      ],
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "WAKE_LOCK",
+        "FOREGROUND_SERVICE",
+        "net.aokaze.osulink.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "security": "safe",
+      "download_url": "https://appteka.store/download/346779/net.aokaze.osulink_0.0.1_3.apk?e=1797268753&s=Vi3xksgJNUeduFhTDlgsTg",
+      "download_expires": 1797268753,
+      "appteka_url": "https://appteka.store/app/1cdr346779",
+      "source_url": "https://github.com/Aokaze-Studio/OsuLink-Android",
+      "versions": [
+        {
+          "version": "0.0.1",
+          "version_code": 3,
+          "downloads": 7,
+          "app_id": "1cdr346779",
+          "url": "https://appteka.store/app/1cdr346779",
+          "slug": "0.0.1",
+          "page": "app/pkg/net.aokaze.osulink/0.0.1/",
+          "download_url": "https://appteka.store/download/346779/net.aokaze.osulink_0.0.1_3.apk?e=1797268753&s=Vi3xksgJNUeduFhTDlgsTg",
+          "download_expires": 1797268753
+        },
+        {
+          "version": "0.0.1",
+          "version_code": 2,
+          "downloads": 6,
+          "app_id": "3bdr346297",
+          "url": "https://appteka.store/app/3bdr346297",
+          "slug": "0.0.1-2",
+          "page": "app/pkg/net.aokaze.osulink/0.0.1-2/",
+          "download_url": "https://appteka.store/download/346297/net.aokaze.osulink_0.0.1_2.apk?e=1797268753&s=YFWqu5MuUn-bwcJn8EfpEg",
+          "download_expires": 1797268753
+        },
+        {
+          "version": "0.0.1",
+          "version_code": 1,
+          "downloads": 6,
+          "app_id": "38fr345473",
+          "url": "https://appteka.store/app/38fr345473",
+          "slug": "0.0.1-1",
+          "page": "app/pkg/net.aokaze.osulink/0.0.1-1/",
+          "download_url": "https://appteka.store/download/345473/net.aokaze.osulink_0.0.1_1.apk?e=1797268753&s=mc5_4qYUXs3GvjqemLZjMQ",
+          "download_expires": 1797268753
+        }
+      ],
+      "page": "app/pkg/net.aokaze.osulink/0.0.1/"
+    },
+    {
+      "package": "com.jirankun.nekofilemanager",
+      "app_id": "bdar329237",
+      "label": "Neko File Manager",
+      "version": "1.0.0",
+      "version_code": 1,
+      "size": 29541045,
+      "downloads": 51,
+      "rating": 5,
+      "rate_count": 1,
+      "category": "Tools",
+      "android": "8.0",
+      "min_sdk": 26,
+      "abi": [
+        "universal"
+      ],
+      "sha1": "bdab80002719796df5036693a359942b2d26f63b",
+      "updated": 1791808029,
+      "icon": "https://appteka.store/icon/55587767c3931b7ca86e9936403e19be91277197.png?e=1798070400&s=8L19y1legeQyljr3MUTtXw",
+      "description": "Neko File Manager adalah aplikasi file manager yang dibuat khusus dengan berusaha melengkapi semua fitur dalam satu aplikasi.\n\nAplikasi ini dikembangkan oleh Zhyllan Fyllah, seorang siswa SMKN 1 Lembah Melintang jurusan Teknik Komputer dan Jaringan (TKJ), yang berfokus pada pengembangan aplikasi Android menggunakan Kotlin dan Jetpack Compose.\n\nStatus: Closed Source (kode sumber tidak dipublikasikan).\n\nAplikasi ini sepenuhnya dibuat untuk proyek portofolio pribadi.",
+      "whats_new": "Versi 1.0.0\n\n- Aplikasi dibuat\n- Penambahan dan penyesuaian beberapa fitur",
+      "screenshots": [
+        "https://appteka.store/screenshot/5a4e24ab7cbfcf875506cd9a96b450713992ae64.jpg?e=1798070400&s=DPRSvDK8QwFciG8rxhKrvA",
+        "https://appteka.store/screenshot/4d438976488fba048e83842f35b7a35f2e5f0c99.jpg?e=1798070400&s=o0zvDvNiib6vT5uZFUjOkA",
+        "https://appteka.store/screenshot/f53f285f2f33f3eee1df9504f7f585c61a57ba2e.jpg?e=1798070400&s=MXmA2J3F1YQKta-kTVSxQw"
+      ],
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "MANAGE_EXTERNAL_STORAGE",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "POST_NOTIFICATIONS",
+        "QUERY_ALL_PACKAGES",
+        "REQUEST_INSTALL_PACKAGES",
+        "REQUEST_DELETE_PACKAGES",
+        "ACCESS_NETWORK_STATE",
+        "com.jirankun.nekofilemanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "security": "safe",
+      "download_url": "https://appteka.store/download/329237/com.jirankun.nekofilemanager_1.0.0_1.apk?e=1797268753&s=8bf3HSG6ZqbibZYcBeCQGg",
+      "download_expires": 1797268753,
+      "appteka_url": "https://appteka.store/app/bdar329237",
+      "source_url": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "version_code": 1,
+          "downloads": 51,
+          "app_id": "bdar329237",
+          "url": "https://appteka.store/app/bdar329237",
+          "slug": "1.0.0",
+          "page": "app/pkg/com.jirankun.nekofilemanager/1.0.0/",
+          "download_url": "https://appteka.store/download/329237/com.jirankun.nekofilemanager_1.0.0_1.apk?e=1797268753&s=8bf3HSG6ZqbibZYcBeCQGg",
+          "download_expires": 1797268753
+        }
+      ],
+      "page": "app/pkg/com.jirankun.nekofilemanager/1.0.0/"
+    },
+    {
+      "package": "com.jirankun.zhtml",
+      "app_id": "646r307816",
+      "label": "Z HTML",
+      "version": "1.0.1",
+      "version_code": 2,
+      "size": 715105,
+      "downloads": 111,
+      "rating": 0,
+      "rate_count": 0,
+      "category": "Tools",
+      "android": "8.0",
+      "min_sdk": 26,
+      "abi": [
+        "arm64-v8a"
+      ],
+      "sha1": "646b56340f3a3dc077853733dc8469808d743779",
+      "updated": 1786203373,
+      "icon": "https://appteka.store/icon/5f1886bdcaadf60bbdb2cf0360ac3a7e2e035c4f.png?e=1798070400&s=DdGvps4X0p4pbIGitJXI-w",
+      "description": "Z HTML adalah aplikasi editor kode web ringan untuk Android yang dirancang untuk membuat dan mengedit HTML, CSS, dan JavaScript langsung dari perangkat Android.\nAplikasi ini menggunakan basis kode web dengan integrasi native Android/JNI untuk memberikan pengalaman penggunaan yang ringan dan responsif.\nFitur:\nEditor HTML, CSS, dan JavaScript\nMenulis dan mengedit kode langsung di perangkat\nAntarmuka sederhana dan ringan\nDukungan untuk proyek berbasis web\nIntegrasi dengan komponen native Android\nZ HTML cocok digunakan untuk belajar, membuat prototipe, maupun mengedit kode web secara langsung melalui perangkat Android.",
+      "whats_new": "Versi 1.0.1 :\n-Perbaikan dan penyesuaian UI\n-Menambahkan fitur template dan elemen\n-Menperbaiki webview editor\n-Penyesuaian path workspace\n-Menambahkan fitur register di layar Aktivasi pertama",
+      "screenshots": [
+        "https://appteka.store/screenshot/0d8f65c7b666bbc484825fc36d6b1d9ef19330f1.jpg?e=1798070400&s=BrR8gmN7QEUPbeNXJBG7JQ",
+        "https://appteka.store/screenshot/b80476144c4cfdc386c8f5d7969a58dc333e891d.jpg?e=1798070400&s=OU6qCh0ojJi4BKtyzuuLbw",
+        "https://appteka.store/screenshot/cd6da950d9abd1a9875d3b0586eb25f198bcbfdc.jpg?e=1798070400&s=6rY9hUmvRcIqvA8dENvfAg",
+        "https://appteka.store/screenshot/e843913632ff4e98877ef987f0953e07406f18a5.jpg?e=1798070400&s=m-FJjp1k9TZBez_V9BlR7A",
+        "https://appteka.store/screenshot/8496572ac4564bec01ccbd36483d2b42856411bb.jpg?e=1798070400&s=TEntoY-K49xokRn0ZPxuTw",
+        "https://appteka.store/screenshot/1a9ebda09329e7e5d20fb8c59857c94bc82333db.jpg?e=1798070400&s=fJw3uPAYlmVRi3NtqTHVug",
+        "https://appteka.store/screenshot/f94cf1b90919a288656633f46d3c4e113e725514.jpg?e=1798070400&s=IBjOht261t8hzGYQGmR86g",
+        "https://appteka.store/screenshot/ea09d744ac89b1f20d287656e043727cecf4a2f7.jpg?e=1798070400&s=x_DaAV3TUaCtl22Lvgjpew"
+      ],
+      "permissions": [
+        "INTERNET",
+        "MANAGE_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "security": "safe",
+      "download_url": "https://appteka.store/download/307816/com.jirankun.zhtml_1.0.1_2.apk?e=1797268752&s=yHb2d7mZA7BEelRS4-_YTQ",
+      "download_expires": 1797268752,
+      "appteka_url": "https://appteka.store/app/646r307816",
+      "source_url": "",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "version_code": 2,
+          "downloads": 87,
+          "app_id": "646r307816",
+          "url": "https://appteka.store/app/646r307816",
+          "slug": "1.0.1",
+          "page": "app/pkg/com.jirankun.zhtml/1.0.1/",
+          "download_url": "https://appteka.store/download/307816/com.jirankun.zhtml_1.0.1_2.apk?e=1797268752&s=yHb2d7mZA7BEelRS4-_YTQ",
+          "download_expires": 1797268752
+        },
+        {
+          "version": "1.0.0",
+          "version_code": 1,
+          "downloads": 24,
+          "app_id": "783r307674",
+          "url": "https://appteka.store/app/783r307674",
+          "slug": "1.0.0",
+          "page": "app/pkg/com.jirankun.zhtml/1.0.0/",
+          "download_url": "https://appteka.store/download/307674/com.jirankun.zhtml_1.0.0_1.apk?e=1797268754&s=PH7dffOirOPQ_4I9YmCZoQ",
+          "download_expires": 1797268754
+        }
+      ],
+      "page": "app/pkg/com.jirankun.zhtml/1.0.1/"
+    }
+  ]
+}

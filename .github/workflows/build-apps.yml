@@ -1,0 +1,70 @@
+name: Build and deploy Aokaze Studio
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    paths:
+      - "apps/**"
+      - "scripts/build-apps.mjs"
+      - "index.html"
+      - "data/apps.json"
+      - "app/**"
+      - "sitemaps/**"
+      - "sitemap_index.xml"
+      - "CNAME"
+      - ".github/workflows/build-apps.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build app pages
+        run: node scripts/build-apps.mjs
+
+      - name: Prepare Pages artifact
+        run: |
+          mkdir -p _site
+          rsync -a --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='_site/' \
+            --exclude='apps/' \
+            --exclude='scripts/' \
+            --exclude='node_modules/' \
+            --exclude='README.md' \
+            --exclude='worker.js' \
+            ./ _site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

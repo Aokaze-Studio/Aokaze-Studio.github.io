@@ -1,0 +1,3 @@
+(index.html, pages/about.html, pages/contact.html, pages/portfolio.html, pages/services.html are all source files, and the deleted files are also source files, so no build artifacts, dependencies, or temp files to ignore)
+
+(empty)

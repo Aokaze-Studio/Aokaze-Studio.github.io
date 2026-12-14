@@ -1,0 +1,45 @@
+Berikut adalah daftar kategori yang terdapat pada screenshot tersebut:
+
+*   Not defined
+*   AI
+*   Art & Design
+*   Auto & Vehicles
+*   Beauty
+*   Books & Reference
+*   Business
+*   Comics
+*   Communication
+*   Dating
+*   Dual Space
+*   Education
+*   Entertainment
+*   Events
+*   Family
+*   Finance
+*   Food & Drink
+*   Games
+*   Google Cast
+*   Health & Fitness
+*   House & Home
+*   Lifestyle
+*   Maps & Navigation
+*   Medical
+*   Music & Audio
+*   News & Magazines
+*   Other
+*   Parenting
+*   Personalization
+*   Photography
+*   Productivity
+*   Root & System
+*   Security & Privacy
+*   Shopping
+*   Social
+*   Sports
+*   TV
+*   Tools
+*   Travel & Local
+*   Video Players & Editors
+*   Wear OS
+*   Weather
+*   Web
