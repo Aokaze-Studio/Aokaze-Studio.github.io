@@ -349,7 +349,7 @@ function appPage(app, version, latest, year) {
 <body>
     <header class="ak-header">
         <div class="ak-shell ak-header__inner">
-            <a class="ak-brand" href="../../../../index.html" aria-label="Aokaze Studio">
+            <a class="ak-brand" href="../../../../" aria-label="Aokaze Studio">
                 <img src="${LOGO}" alt="Aokaze Studio" width="94" height="38">
             </a>
         </div>
@@ -357,7 +357,7 @@ function appPage(app, version, latest, year) {
 
     <main class="ak-main">
         <div class="ak-shell">
-            <a class="ak-back" href="../../../../index.html">${icon("chevron-back")}All apps</a>
+            <a class="ak-back" href="../../../../">${icon("chevron-back")}All apps</a>
 
             <section class="ak-detail-hero">
                 <span class="ak-detail-hero__icon">
